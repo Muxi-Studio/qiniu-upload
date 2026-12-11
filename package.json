@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "coveralls": "^3.0.2",
-    "eslint": "^4.19.1",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb": "^17.0.0",
     "eslint-plugin-import": "^2.12.0",
     "eslint-plugin-jsx-a11y": "^6.0.3",
@@ -38,7 +38,7 @@
     "istanbul": "^0.4.5",
     "mocha": "^5.2.0",
     "prettier": "^1.13.7",
-    "pretty-quick": "^1.6.0",
+    "pretty-quick": "^4.2.2",
     "should": "^13.2.3"
   }
 }
